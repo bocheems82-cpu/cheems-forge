@@ -1,0 +1,4 @@
+interface:
+  display_name: "CheemsForge"
+  short_description: "生成 COLA 六模块 Java 工程，定位用例并扩展 DDD 业务域"
+  default_prompt: "使用 $cheems-forge 梳理当前项目的模块边界，按现有约定实现需求并验证。"
